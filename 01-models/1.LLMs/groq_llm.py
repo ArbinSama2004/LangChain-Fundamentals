@@ -8,5 +8,7 @@ llm = ChatGroq(
     temperature=0
 )
 
-response = llm.invoke("Explain LangChain in one sentence.")
+user_input = input("Ask any question to LLM")
+response = llm.invoke("user_input")
+
 print(response.content)
