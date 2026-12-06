@@ -8,7 +8,7 @@ llm = ChatGroq(
     temperature=0
 )
 
-user_input = input("Ask any question to LLM")
-response = llm.invoke("user_input")
+user_input = input("Ask any question to LLM:\t")
+response = llm.invoke(user_input)
 
 print(response.content)
