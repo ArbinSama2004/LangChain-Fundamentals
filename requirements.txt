@@ -25,6 +25,9 @@ transformers
 huggingface-hub
 torch
 
+# Sentence Transformers Integration
+sentence-transformers
+
 # Environment Variable Management
 python-dotenv
 
