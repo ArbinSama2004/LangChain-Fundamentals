@@ -3,7 +3,7 @@
 Hands-on code implementations, exercises, and notes.
 
 ## Topics Covered
-- **Models:** LLMs, ChatModels, and Embedding Models (OpenAI, Hugging Face, Gemini)
+- **Models:** LLMs, ChatModels, and Embedding Models (OpenAI, Hugging Face, Gemini, Groq, Anthropic)
 - **Prompts:** Prompt templates, dynamic prompting, and message history
 - **Structured Output:** Pydantic, TypedDict, and JSON schema parsing
 - **Chains & Runnables:** Sequential, parallel, and conditional chains using LCEL
@@ -20,7 +20,7 @@ Hands-on code implementations, exercises, and notes.
    ```bash
    pip install -r requirements.txt
    ```
-3. Create a `.env` file in the root directory and add your API keys:
-   ```env
-   OPENAI_API_KEY = your_key_here
+3. Create `.env` file in the root directory and add your API keys:
+   ```bash
+   cp -n .env.example .env
    ```
