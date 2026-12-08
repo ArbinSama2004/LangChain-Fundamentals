@@ -12,6 +12,9 @@ langchain-groq
 # Anthropic Integration
 langchain-anthropic
 
+# Ollama Integration
+langchain-ollama
+
 # Google Gemini (PaLM) Integration
 langchain-google-genai
 google-generativeai
