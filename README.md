@@ -24,3 +24,7 @@ Hands-on code implementations, exercises, and notes.
    ```bash
    cp -n .env.example .env
    ```
+4. To run python script such as 02-prompts/prompt_ui.py, 02-prompts/prompt_ui_chain.py or scripts that have streamlit:
+   ```bash
+   streamlit run file_path
+   ```
