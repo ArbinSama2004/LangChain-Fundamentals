@@ -37,3 +37,6 @@ scikit-learn
 
 # Streamlit for UI Interface
 streamlit
+
+# Pydantic for Data Validation
+pydantic
