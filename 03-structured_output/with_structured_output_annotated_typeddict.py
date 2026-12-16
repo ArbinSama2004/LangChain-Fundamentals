@@ -3,10 +3,7 @@ Use typed dict, annotated, optional and literal to review a sentiment
 """
 
 from langchain_ollama import ChatOllama
-from dotenv import load_dotenv
 from typing import TypedDict, Annotated, Optional, Literal
-
-load_dotenv()
 
 model = ChatOllama(
     model = 'qwen2.5:1.5b'

@@ -3,10 +3,7 @@ Simple typed dict use case to review a sentiment
 """
 
 from langchain_ollama import ChatOllama
-from dotenv import load_dotenv
 from typing import TypedDict
-
-load_dotenv()
 
 model = ChatOllama(
     model = 'qwen2.5:1.5b',
